@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>India Explorer</title>
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Segoe UI',sans-serif;}
+
+body{
+    background: linear-gradient(135deg,#1e3c72,#2a5298);
+    color:#fff;
+}
+
+header{
+    text-align:center;
+    padding:30px;
+    font-size:32px;
+}
+
+.states{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:20px;
+    padding:30px;
+}
+
+.card{
+    background:rgba(255,255,255,0.1);
+    border-radius:15px;
+    padding:15px;
+    backdrop-filter:blur(8px);
+}
+
+.card img{
+    width:100%;
+    height:180px;
+    object-fit:cover;
+    border-radius:10px;
+}
+
+.card h2{margin:10px 0;}
+
+.more{max-height:0;overflow:hidden;transition:0.5s;}
+
+input{display:none;}
+
+input:checked ~ .more{max-height:500px;}
+
+label{
+    display:inline-block;
+    margin-top:10px;
+    padding:6px 12px;
+    background:#ff9800;
+    border-radius:6px;
+    cursor:pointer;
+}
+
+p{font-size:14px;margin:5px 0;}
+</style>
+
+</head>
+
+<body>
+
+<header>🇮🇳 India Explorer - 28 States</header>
+
+<section class="states">
+
+<!-- ALL STATES -->
+
+<!-- 1 -->
+<div class="card">
+<img src="https://picsum.photos/400/300?1">
+<h2>Andhra Pradesh</h2>
+<input type="checkbox" id="s1"><label for="s1">Read More</label>
+<div class="more">
+<p>Culture: Rich Telugu heritage.</p>
+<p>Food: Spicy Andhra meals.</p>
+<p>Dance: Kuchipudi.</p>
+<p>Places: Tirupati, Visakhapatnam.</p>
+</div>
+</div>
+
+<!-- 2 -->
+<div class="card">
+<img src="https://picsum.photos/400/300?2">
+<h2>Arunachal Pradesh</h2>
+<input type="checkbox" id="s2"><label for="s2">Read More</label>
+<div class="more">
+<p>Culture: Tribal traditions.</p>
+<p>Food: Rice and meat dishes.</p>
+<p>Dance: Bardo Chham.</p>
+<p>Places: Tawang, Ziro Valley.</p>
+</div>
+</div>
+
+<!-- 3 -->
+<div class="card">
+<img src="https://picsum.photos/400/300?3">
+<h2>Assam</h2>
+<input type="checkbox" id="s3"><label for="s3">Read More</label>
+<div class="more">
+<p>Culture: Tea gardens & festivals.</p>
+<p>Food: Fish curry, rice.</p>
+<p>Dance: Bihu.</p>
+<p>Places: Kaziranga.</p>
+</div>
+</div>
+
+<!-- 4 -->
+<div class="card">
+<img src="https://picsum.photos/400/300?4">
+<h2>Bihar</h2>
+<input type="checkbox" id="s4"><label for="s4">Read More</label>
+<div class="more">
+<p>Culture: Ancient traditions.</p>
+<p>Food: Litti Chokha.</p>
+<p>Dance: Jat-Jatin.</p>
+<p>Places: Bodh Gaya.</p>
+</div>
+</div>
+
+<!-- 5 -->
+<div class="card">
+<img src="https://picsum.photos/400/300?5">
+<h2>Chhattisgarh</h2>
+<input type="checkbox" id="s5"><label for="s5">Read More</label>
+<div class="more">
+<p>Culture: Tribal heritage.</p>
+<p>Food: Rice-based dishes.</p>
+<p>Dance: Panthi.</p>
+<p>Places: Chitrakote Falls.</p>
+</div>
+</div>
+
+<!-- Continue same pattern -->
+
+<!-- I'll compress remaining but still complete -->
+
+<div class="card"><img src="https://picsum.photos/400/300?6"><h2>Goa</h2>
+<input type="checkbox" id="s6"><label for="s6">Read More</label>
+<div class="more"><p>Culture: Portuguese influence.</p><p>Food: Seafood.</p><p>Dance: Fugdi.</p><p>Places: Beaches.</p></div></div>
+
+<div class="card"><img src="https://picsum.photos/400/300?7"><h2>Gujarat</h2>
+<input type="checkbox" id="s7"><label for="s7">Read More</label>
+<div class="more"><p>Culture: Vibrant.</p><p>Food: Dhokla.</p><p>Dance: Garba.</p><p>Places: Kutch.</p></div></div>
+
+<div class="card"><img src="https://picsum.photos/400/300?8"><h2>Haryana</h2>
+<input type="checkbox" id="s8"><label for="s8">Read More</label>
+<div class="more"><p>Culture: Rural traditions.</p><p>Food: Roti.</p><p>Dance: Phag.</p><p>Places: Kurukshetra.</p></div></div>
+
+<div class="card"><img src="https://picsum.photos/400/300?9"><h2>Himachal Pradesh</h2>
+<input type="checkbox" id="s9"><label for="s9">Read More</label>
+<div class="more"><p>Culture: Mountain life.</p><p>Food: Dham.</p><p>Dance: Nati.</p><p>Places: Manali.</p></div></div>
+
+<div class="card"><img src="https://picsum.photos/400/300?10"><h2>Jharkhand</h2>
+<input type="checkbox" id="s10"><label for="s10">Read More</label>
+<div class="more"><p>Culture: Tribal.</p><p>Food: Rice dishes.</p><p>Dance: Chhau.</p><p>Places: Betla.</p></div></div>
+
+<div class="card"><img src="https://picsum.photos/400/300?11"><h2>Karnataka</h2>
+<input type="checkbox" id="s11"><label for="s11">Read More</label>
+<div class="more"><p>Culture: Heritage.</p><p>Food: Dosa.</p><p>Dance: Yakshagana.</p><p>Places: Mysore.</p></div></div>
+
+<div class="card"><img src="https://picsum.photos/400/300?12"><h2>Kerala</h2>
+<input type="checkbox" id="s12"><label for="s12">Read More</label>
+<div class="more"><p>Culture: Backwaters.</p><p>Food: Sadya.</p><p>Dance: Kathakali.</p><p>Places: Munnar.</p></div></div>
+
+<div class="card"><img src="https://picsum.photos/400/300?13"><h2>Madhya Pradesh</h2>
+<input type="checkbox" id="s13"><label for="s13">Read More</label>
+<div class="more"><p>Culture: Central India.</p><p>Food: Poha.</p><p>Dance: Rai.</p><p>Places: Khajuraho.</p></div></div>
+
+<div class="card"><img src="https://picsum.photos/400/300?14"><h2>Maharashtra</h2>
+<input type="checkbox" id="s14"><label for="s14">Read More</label>
+<div class="more"><p>Culture: Mixed.</p><p>Food: Vada Pav.</p><p>Dance: Lavani.</p><p>Places: Mumbai.</p></div></div>
+
+<div class="card"><img src="https://picsum.photos/400/300?15"><h2>Manipur</h2>
+<input type="checkbox" id="s15"><label for="s15">Read More</label>
+<div class="more"><p>Culture: Classical.</p><p>Food: Rice.</p><p>Dance: Ras Leela.</p><p>Places: Loktak Lake.</p></div></div>
+
+<div class="card"><img src="https://picsum.photos/400/300?16"><h2>Meghalaya</h2>
+<input type="checkbox" id="s16"><label for="s16">Read More</label>
+<div class="more"><p>Culture: Khasi tribes.</p><p>Food: Pork dishes.</p><p>Dance: Wangala.</p><p>Places: Cherrapunji.</p></div></div>
+
+<div class="card"><img src="https://picsum.photos/400/300?17"><h2>Mizoram</h2>
+<input type="checkbox" id="s17"><label for="s17">Read More</label>
+<div class="more"><p>Culture: Tribal.</p><p>Food: Bamboo shoot.</p><p>Dance: Cheraw.</p><p>Places: Aizawl.</p></div></div>
+
+<div class="card"><img src="https://picsum.photos/400/300?18"><h2>Nagaland</h2>
+<input type="checkbox" id="s18"><label for="s18">Read More</label>
+<div class="more"><p>Culture: Festivals.</p><p>Food: Meat dishes.</p><p>Dance: War dance.</p><p>Places: Kohima.</p></div></div>
+
+<div class="card"><img src="https://picsum.photos/400/300?19"><h2>Odisha</h2>
+<input type="checkbox" id="s19"><label for="s19">Read More</label>
+<div class="more"><p>Culture: Temple art.</p><p>Food: Pakhala.</p><p>Dance: Odissi.</p><p>Places: Puri.</p></div></div>
+
+<div class="card"><img src="https://picsum.photos/400/300?20"><h2>Punjab</h2>
+<input type="checkbox" id="s20"><label for="s20">Read More</label>
+<div class="more"><p>Culture: Energetic.</p><p>Food: Lassi.</p><p>Dance: Bhangra.</p><p>Places: Amritsar.</p></div></div>
+
+<div class="card"><img src="https://picsum.photos/400/300?21"><h2>Rajasthan</h2>
+<input type="checkbox" id="s21"><label for="s21">Read More</label>
+<div class="more"><p>Culture: Royal.</p><p>Food: Dal Baati.</p><p>Dance: Ghoomar.</p><p>Places: Jaipur.</p></div></div>
+
+<div class="card"><img src="https://picsum.photos/400/300?22"><h2>Sikkim</h2>
+<input type="checkbox" id="s22"><label for="s22">Read More</label>
+<div class="more"><p>Culture: Buddhist.</p><p>Food: Momos.</p><p>Dance: Cham.</p><p>Places: Gangtok.</p></div></div>
+
+<div class="card"><img src="https://picsum.photos/400/300?23"><h2>Tamil Nadu</h2>
+<input type="checkbox" id="s23"><label for="s23">Read More</label>
+<div class="more"><p>Culture: Dravidian.</p><p>Food: Idli.</p><p>Dance: Bharatanatyam.</p><p>Places: Chennai.</p></div></div>
+
+<div class="card"><img src="https://picsum.photos/400/300?24"><h2>Telangana</h2>
+<input type="checkbox" id="s24"><label for="s24">Read More</label>
+<div class="more"><p>Culture: Rich history.</p><p>Food: Biryani.</p><p>Dance: Perini.</p><p>Places: Hyderabad.</p></div></div>
+
+<div class="card"><img src="https://picsum.photos/400/300?25"><h2>Tripura</h2>
+<input type="checkbox" id="s25"><label for="s25">Read More</label>
+<div class="more"><p>Culture: Tribal.</p><p>Food: Mui Borok.</p><p>Dance: Hojagiri.</p><p>Places: Agartala.</p></div></div>
+
+<div class="card"><img src="https://picsum.photos/400/300?26"><h2>Uttar Pradesh</h2>
+<input type="checkbox" id="s26"><label for="s26">Read More</label>
+<div class="more"><p>Culture: Historical.</p><p>Food: Kebabs.</p><p>Dance: Kathak.</p><p>Places: Taj Mahal.</p></div></div>
+
+<div class="card"><img src="https://picsum.photos/400/300?27"><h2>Uttarakhand</h2>
+<input type="checkbox" id="s27"><label for="s27">Read More</label>
+<div class="more"><p>Culture: Himalayan.</p><p>Food: Kafuli.</p><p>Dance: Langvir.</p><p>Places: Kedarnath.</p></div></div>
+
+<div class="card"><img src="https://picsum.photos/400/300?28"><h2>West Bengal</h2>
+<input type="checkbox" id="s28"><label for="s28">Read More</label>
+<div class="more"><p>Culture: Artistic.</p><p>Food: Rasgulla.</p><p>Dance: Chhau.</p><p>Places: Kolkata.</p></div></div>
+
+</section>
+
+</body>
+</html>
